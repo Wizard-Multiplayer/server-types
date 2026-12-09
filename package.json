@@ -1,6 +1,6 @@
 {
   "name": "@wizard-multiplayer/server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official TypeScript definitions and SDK utilities for Wizard Multiplayer (WizMP) QuickJS server scripts",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
