@@ -1,0 +1,42 @@
+{
+  "name": "@wizard-multiplayer/server",
+  "version": "1.0.0",
+  "description": "Official TypeScript definitions and SDK utilities for Wizard Multiplayer (WizMP) QuickJS server scripts",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "wizmp",
+    "wizard-multiplayer",
+    "hogwarts-legacy",
+    "server",
+    "quickjs",
+    "typescript",
+    "types"
+  ],
+  "author": "Wizard Multiplayer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wizard-Multiplayer/server-types.git"
+  },
+  "homepage": "https://wizmp.online",
+  "bugs": {
+    "url": "https://github.com/Wizard-Multiplayer/server-types/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
